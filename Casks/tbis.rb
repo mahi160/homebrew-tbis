@@ -1,7 +1,7 @@
 cask "tbis" do
   # version and sha256 are bumped by tbis's release workflow on every release
-  version "0.11.0"
-  sha256 "d4afe8e5a6edd5ee8d845b02bda045ad76f49e453ac56f15dfc87e529189d1f1"
+  version "0.12.0"
+  sha256 "2cf713fe0bea004209c3c943dd3c3ed8b756f994f39cd32013c004776a8daf9b"
 
   url "https://github.com/mahi160/tbis/releases/download/v#{version}/tbis-#{version}-macos-arm64.zip"
   name "tbis"

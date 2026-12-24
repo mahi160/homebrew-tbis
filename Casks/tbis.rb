@@ -18,7 +18,8 @@ cask "tbis" do
   auto_updates true
   # the release bundles arm64 Homebrew libraries, including libmpv
   depends_on arch: :arm64
-  depends_on :macos
+  # the bundled libraries are built for macOS 15
+  depends_on macos: :sequoia
 
   app "tbis.app"
 
